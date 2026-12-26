@@ -31,7 +31,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/live-pahina-logo.png",
+        url: "/Logo.jpg",
         alt: "Live Pahina Logo",
       },
     ],
@@ -41,7 +41,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Live Pahina",
     description: "Welcome to Live Pahina.",
-    images: ["/live-pahina-logo.png"],
+    images: ["/Logo.jpg"],
   },
 };
 
